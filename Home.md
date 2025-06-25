@@ -14,14 +14,14 @@ Instructions on how to configure the automation settings and input enrollment de
 * You must **have the selected browser installed** on your system, it is not automatically installed.
 
 ### Headless Mode
-* When enabled, the browser runs in the background without displaying a window.
-* Disable this option if you want to see the automation process in real-time.
-* Headless mode is faster but provides no visual feedback.
+* When enabled, a simulated browser will run in a background process without opening a window.
+* It is _recommended_ to **keep this option disabled** as it sometimes causes issues with the navigation and CSS selectors.
+* Headless mode is technically faster, mainly for startup, but you lose the ability to take over control of the browser if something breaks halfway.
 
 ### Dry Run Mode
 * When enabled, the program simulates the enrollment process without actually enrolling.
 * Use this to test your configuration and see what would happen without making changes.
-* Recommended for first-time usage to verify everything works correctly.
+* You can use this option while enrollments are still closed. It works by using the visibility checkbox (which shows/hides time slots in the schedule) to simulate selecting a slot, instead of using the actual enrollment checkbox that only appears when enrollment opens.
 
 ### Enrollment Index
 * The position number of the enrollment period you want to use from the available list.
