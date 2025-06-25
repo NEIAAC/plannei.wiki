@@ -34,7 +34,7 @@ Instructions on how to configure the automation settings and input enrollment de
   2. PL (Practical Lab) preferences - class numbers separated by `#` (e.g., `1#2#3`).
   3. TP (Theoretical-Practical) preferences - class numbers separated by `#` (e.g., `1#2`).
   4. T (Theoretical) preferences - class numbers separated by `#` (e.g., `1`).
-  5. T/TP (Theoretical/Theoretical-Practical) - class numbers separated by `#` (e.g., `1`), some courses have these different T/TP style schedules grouped into one.
+  5. T/TP (Theoretical/Theoretical-Practical) - class numbers separated by `#` (e.g., `1`), some courses have these two grouped into one choice, you can add those cases here.
 * The **first row** is used for column headers and is **skipped/reserved**.
 * You can leave any of the class type columns empty if you don't want to pick a schedule for that class type.
 * The program will try to enroll in your class preferences in the number order (from left to right).
