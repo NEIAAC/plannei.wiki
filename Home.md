@@ -29,15 +29,15 @@ Instructions on how to configure the automation settings and input enrollment de
 * Check the InfoRestudante portal to see which enrollment periods are available.
 
 ### Schedule Table
-* Pick a CSV or Excel file (.xlsx) containing your class preferences.
+* Pick a table file containing your class preferences, both CSV and modern spreadsheet files are accepted.
 * The table must have exactly 4 columns with the following structure:
-  * **Column 1**: Class ID (e.g., "L1001", "M2045") - the unique identifier for each course.
-  * **Column 2**: PL (Practical Lab) preferences - class numbers separated by `#` (e.g., "01#02#03").
-  * **Column 3**: TP (Theoretical-Practical) preferences - class numbers separated by `#` (e.g., "01#02").
-  * **Column 4**: T (Theoretical) preferences - class numbers separated by `#` (e.g., "01").
+  * **Column 1**: Class ID (e.g., "1001031", "2045421") - the unique identifier for each course, which you can get from the enrollment page.
+  * **Column 2**: PL (Practical Lab) preferences - class numbers separated by `#` (e.g., "1#2#3").
+  * **Column 3**: TP (Theoretical-Practical) preferences - class numbers separated by `#` (e.g., "1#2").
+  * **Column 4**: T (Theoretical) preferences - class numbers separated by `#` (e.g., "1").
 * The **first row** is used for column headers and is **skipped/reserved**.
-* You can leave columns empty if you don't have preferences for that class type.
-* The program will try to enroll in your preferences in the order specified.
+* You can leave any of the last 3 columns empty if you don't have preferences for that class type or if the course does not have those classes.
+* The program will try to enroll in your preferences in the number order specified in cell, from left to right.
 
 # Tips
 
