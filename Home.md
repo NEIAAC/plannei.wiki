@@ -14,7 +14,7 @@ Instructions on how to configure the automation settings and input enrollment de
 * You must **have the selected browser installed** on your system, it is not automatically installed.
 
 ### Headless Mode
-* When enabled, a simulated browser will run in a background process without opening a window.
+* When enabled, a minimal browser instance will run in a background process without opening a window.
 * It is _recommended_ to **keep this option disabled** as it sometimes causes issues with the navigation and CSS selectors.
 * Headless mode is technically faster, mainly for startup, but you lose the ability to take over control of the browser if something breaks halfway.
 
