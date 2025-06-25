@@ -25,9 +25,7 @@ Instructions on how to configure the automation settings and input enrollment de
 * You can use this option while enrollments are still closed. It works by using the visibility checkbox (which shows/hides time slots in the schedule) to simulate selecting a slot, instead of using the actual enrollment checkbox that only appears when enrollment opens.
 
 ### Enrollment Index
-* The position number of the enrollment period you want to use from the available list.
-* This corresponds to the row number in the enrollment table (starting from 1).
-* Check the InfoRestudante portal to see which enrollment periods are available.
+* The index of the row (starting at 1) containing the degree you want to fill in the schedule for, at the degree selection page.
 
 ### Schedule Table
 * Pick a table file containing your class preferences, both CSV and modern spreadsheet files are accepted.
