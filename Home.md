@@ -32,14 +32,14 @@ Instructions on how to configure the automation settings and input enrollment de
 ### Schedule Table
 * Pick a table file containing your class preferences, both CSV and modern spreadsheet files are accepted.
 * The table must have exactly 4 columns with the following structure:
-  1. Course ID (e.g., `1001031`, `2045421`) - the unique identifier for each course, which you can get from the enrollment page.
+  1. Course ID (e.g., `1001031`, `2045421`) - the unique identifier for each course, which you can get from the enrollment page. Accepts optional text after a `#` so you can write a human readable name (e.g, `1001031#Algebra`) for better organization.
   2. PL (Practical Lab) preferences - class numbers separated by `#` (e.g., `1#2#3`).
   3. TP (Theoretical-Practical) preferences - class numbers separated by `#` (e.g., `1#2`).
   4. T (Theoretical) preferences - class numbers separated by `#` (e.g., `1`).
 * The **first row** is used for column headers and is **skipped/reserved**.
 * You can leave any of the last 3 columns empty if you don't have preferences for that class type or if the course does not have those classes.
 * The program will try to enroll in your class preferences in the number order (from left to right) specified in each of the 3 cells.
-* Whitespace is ignored and trimmed so you can have class preferences like this `1 # 2 # 3` if you prefer it for better readability, or course IDs like `1001031 # Algebra`. 
+* Whitespace is ignored and trimmed so you can have class preferences like `1 # 2 # 3`, for better readability. Course IDs can also be like `1001031 # Algebra`. 
 
 # Tips
 
