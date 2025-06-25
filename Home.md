@@ -37,7 +37,7 @@ Instructions on how to configure the automation settings and input enrollment de
   4. T (Theoretical) preferences - class numbers separated by `#` (e.g., `1`).
 * The **first row** is used for column headers and is **skipped/reserved**.
 * You can leave any of the last 3 columns empty if you don't have preferences for that class type or if the course does not have those classes.
-* The program will try to enroll in your preferences in the number order specified in cell, from left to right.
+* The program will try to enroll in your class preferences in the number order (from left to right) specified in each of the 3 cells.
 
 # Tips
 
