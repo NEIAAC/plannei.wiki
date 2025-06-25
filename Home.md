@@ -7,7 +7,7 @@ Instructions on how to configure the automation settings and input enrollment de
 
 ### Login Password
 * Password used for the account with the above email address.
-* NOTE: The app does all the processing locally on your machine, credentials like this password never leave your computer except to be sent to the portal login. Every step taken by the app is part of the open source code and the final binaries added to a release are built with a SHA to ensure integrity with the public code.
+* **NOTE:** The app does all the processing locally on your machine, credentials like this password never leave your computer except to be sent to the portal login. Every step taken by the app is part of the open source code and the final binaries added to a release are built with a SHA to ensure integrity with the public code.
 
 ### Browser Choice
 * Select which browser engine to use for automation.
