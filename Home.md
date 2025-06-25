@@ -31,7 +31,7 @@ Instructions on how to configure the automation settings and input enrollment de
 ### Schedule Table
 * Pick a table file containing your class preferences, both CSV and modern spreadsheet files are accepted.
 * The table must have exactly 4 columns with the following structure:
-  1. Class ID (e.g., `1001031`, `2045421`) - the unique identifier for each course, which you can get from the enrollment page.
+  1. Course ID (e.g., `1001031`, `2045421`) - the unique identifier for each course, which you can get from the enrollment page.
   2. PL (Practical Lab) preferences - class numbers separated by `#` (e.g., `1#2#3`).
   3. TP (Theoretical-Practical) preferences - class numbers separated by `#` (e.g., `1#2`).
   4. T (Theoretical) preferences - class numbers separated by `#` (e.g., `1`).
@@ -43,58 +43,24 @@ Instructions on how to configure the automation settings and input enrollment de
 
 Recommendations before running the automation:
 
-* Test with Dry Run mode enabled first to verify your configuration.
-* Double-check your login credentials before running.
-* Ensure your schedule table follows the exact 4-column format.
-* Verify all class IDs in your table match those shown in InfoRestudante.
-* Check that the enrollment period you selected is still open.
-* Have your browser (Chrome or Firefox) installed and updated.
-* Monitor the log output for status messages and error information.
-* Remember that the first row of your schedule table is considered headers and will be skipped.
-* Use the enrollment index carefully - double-check which enrollment period you're targeting.
+* Verify all course IDs in your table match existing courses in the portal.
+* The program will automatically skip full classes and continue with your next preference, make sure you set enough alternatives to automate even the worst cases.
+* Mandatory classes are ignored if specified anyways.
 
 # Troubleshooting
 
 Common issues and solutions.
 
 #### Login failed
-* Verify your email and password are correct.
-* Check if your account is locked or requires additional authentication.
-* Ensure you're using your university credentials, not personal email credentials.
+* Assuming your email and password are correct, the browser may be encountering a CAPTCHA if you entered the wrong password too many times.
 
 #### Browser initialization failed
-* Make sure you have Chrome or Firefox installed on your system.
+* Make sure you have the selected browser installed on your system, the app does not install it for you.
 * Try switching to a different browser option.
 * Update your browser to the latest version.
 * Check if your antivirus software is blocking the browser automation.
-
-#### No supported browser found
-* Install either Google Chrome or Mozilla Firefox on your system.
-* Ensure the browser executable is in your system's PATH.
-* Try running the program as administrator if on Windows.
 
 #### Failed to find enrollment with index
 * Check the enrollment index number you specified.
 * Log into InfoRestudante manually to see how many enrollment periods are available.
 * Remember that indexing starts from 1, not 0.
-
-#### Table loading failed
-* Verify your CSV or Excel file is properly formatted.
-* Ensure the file has exactly 4 columns.
-* Check that the file is not corrupted and can be opened in Excel or a text editor.
-* Make sure the file path is correct and accessible.
-
-#### Class not found
-* Verify the class IDs in your schedule table match exactly with those in InfoRestudante.
-* Check for typos or extra spaces in class IDs.
-* Some classes might not be available for the selected enrollment period.
-
-#### Schedule choice not available yet
-* The enrollment period for that specific class might not be open yet.
-* Check the enrollment calendar for when each class opens for registration.
-* The program will skip classes that aren't available and continue with others.
-
-#### Class is full or mandatory
-* The program will automatically skip full classes and continue with your next preference.
-* Mandatory classes are automatically enrolled and don't require manual selection.
-* Check if you have alternative preferences for full classes.
