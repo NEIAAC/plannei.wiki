@@ -25,7 +25,7 @@ Instructions on how to configure the automation settings and input enrollment de
 * You can use this option while enrollments are still closed. It works by using the visibility checkbox (which shows/hides time slots in the schedule) to simulate selecting a slot, instead of using the actual enrollment checkbox that only appears when enrollment opens.
 
 ### Enrollment Index
-* The index of the row (starting at 1) containing the degree you want to fill in the schedule for, at the degree selection page.
+* The index of the row (starting at 1) containing the degree you want to fill in the schedule for, at the degree selection page. Most people are usually only undertaking one degree at a time, in which case this value should be kept at 1.
 
 ### Schedule Table
 * Pick a table file containing your class preferences, both CSV and modern spreadsheet files are accepted.
