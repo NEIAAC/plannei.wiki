@@ -3,12 +3,10 @@
 Instructions on how to configure the automation settings and input enrollment details.
 
 ### Login Email
-* Your university email address used to access the InfoRestudante portal.
-* Use your full email address, e.g `student@example.com`.
+* Your university email address.
 
 ### Login Password
-* Your password for the InfoRestudante portal.
-* Use your regular account password for the university system.
+* Your password used for the account with the above email address.
 
 ### Browser Choice
 * Select which browser engine to use for automation.
