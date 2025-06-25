@@ -10,9 +10,8 @@ Instructions on how to configure the automation settings and input enrollment de
 
 ### Browser Choice
 * Select which browser engine to use for automation.
-* Available options are Chrome and Firefox.
 * Chrome is recommended for better compatibility and performance.
-* You must have the selected browser installed on your system.
+* You must **have the selected browser installed** on your system, it is not automatically installed.
 
 ### Headless Mode
 * When enabled, the browser runs in the background without displaying a window.
