@@ -62,6 +62,4 @@ Common issues and solutions.
 * Check if your antivirus software is blocking the browser automation.
 
 #### Failed to find enrollment with index
-* Check the enrollment index number you specified.
-* Log into InfoRestudante manually to see how many enrollment periods are available.
-* Remember that indexing starts from 1, not 0.
+* You probably set this value to something other then 1 by accident, set it back to 1, you only need to up it you're undertaking more than one degree at a time, which means you have multiple schedule enrollment pages.
