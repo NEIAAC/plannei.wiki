@@ -39,6 +39,7 @@ Instructions on how to configure the automation settings and input enrollment de
 * The **first row** is used for column headers and is **skipped/reserved**.
 * You can leave any of the last 3 columns empty if you don't have preferences for that class type or if the course does not have those classes.
 * The program will try to enroll in your class preferences in the number order (from left to right) specified in each of the 3 cells.
+* Whitespace is ignored and trimmed so you can have class preferences like this `1 # 2 # 3` if you prefer it for better readability, or course IDs like `1001031 # Algebra`. 
 
 # Tips
 
